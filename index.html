@@ -48,7 +48,7 @@ button:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
 .pins{display:flex;gap:8px;flex-wrap:wrap}
 .pins input{flex:1 1 120px;font:700 22px/1 "DM Sans",sans-serif;letter-spacing:.4em;text-align:center;min-height:50px;border-radius:12px;border:1.5px solid rgba(255,255,255,.25);background:rgba(0,0,0,.2);color:var(--ink)}
 .pins input:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
-.pins button{flex:1 1 120px;background:var(--kraft);color:#3b2a16;border:0}
+.pins button{flex:1 1 120px;background:var(--kraft);color:#3b2a16;border:0}.pins button:disabled{opacity:.45;cursor:default}
 #pinMsg{min-height:22px;margin:10px 0 0;color:#ffd9a8;font-size:14px}
 </style>
 <form class="pin-box" id="pinBox" autocomplete="off">
@@ -146,7 +146,7 @@ button:focus-visible{outline:3px solid #ffd27a;outline-offset:2px}
 
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<script src="config.js"></script>
+<script src="config.js?v=2"></script>
 <script>
 {
 const D=[{"n": "Eva", "c": "MQsQZsgpz/ur"}, {"n": "Thibaut", "c": "TK36ZEzpbGM="}, {"n": "Lilien", "c": "TFPVqQoI7Kx9zw=="}, {"n": "Julie", "c": "B2CU2MvbZ6o="}, {"n": "Adrien", "c": "ubU8H9OI"}, {"n": "Angelie", "c": "UWSGEoEO84U="}, {"n": "Kevin", "c": "W+EFnWObqSg="}, {"n": "Maude", "c": "VjYXMXwlh+1i"}, {"n": "Leona", "c": "UgdIayVeXwUTpQ=="}];
